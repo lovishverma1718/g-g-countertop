@@ -26,3 +26,6 @@ paint             images.unsplash.com/photo-1693985120993-e9b203ce7631
 
 ## Fonts (SIL Open Font License)
 Hedvig Letters Serif, Instrument Sans, Anek Gurmukhi
+
+## Footer credit
+assets/logo/binary-crafters.png is the Binary Crafters logo, from binarycrafters.com
